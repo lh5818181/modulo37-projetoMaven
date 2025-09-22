@@ -1,0 +1,16 @@
+# Diretório de build do Maven
+/target/
+
+# Arquivos de IDEs
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Configurações locais
+.env
+.DS_Store
+
+# Arquivos do sistema
+Thumbs.db
